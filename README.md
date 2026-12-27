@@ -2,7 +2,7 @@
 
 止まれないペンギンを交互にすべらせて、先に魚の上でぴたっと止めたほうが勝ちの、2人用ボードゲーム。盤は対局のたびに変わる。CPU 対戦（3段階）と、1台で向かい合う2人対戦ができるブラウザゲーム。
 
-- 日本語：https://penguin-stop.vercel.app/　英語：https://penguin-stop.vercel.app/en/ （仮の URL。まだ公開していない）
+- 日本語：https://penguin-stop.vercel.app/　英語：https://penguin-stop.vercel.app/en/
 - まとめサイト：https://app-lab-rust.vercel.app
 
 ## 開発
@@ -13,6 +13,7 @@ npm run dev        # 手元で動かす
 npm test           # ルール・照合・盤・自動対戦・data・SEO・使ってはいけない言葉
 npm run build      # dist/ に日英2ページを作る
 node tools/screens.mjs [写真のフォルダ] [名前でしぼる]   # 画面のテスト（ビルドのあと。最後まで遊ぶ）
+BASE_URL=https://penguin-stop.vercel.app node tools/screens.mjs   # 公開した URL で同じテスト（Git Bash）
 node tools/og/build.mjs                  # og.png とアイコンを作り直す
 python sim/make_fixtures.py              # 照合の答えを作り直す（sim/rules.py を直したとき）
 python sim/crosscheck.py                 # sim の Python 版と JS 版の照合

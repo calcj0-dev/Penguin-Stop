@@ -1,7 +1,7 @@
 {
  "note": "検索とシェアのための文言（D10）。避ける言葉は使わない（banned_words.json でテスト）。本番は / が日本語、/en/ が英語",
  "baseUrl": "https://penguin-stop.vercel.app",
- "baseUrlProvisional": true,
+ "baseUrlProvisional": false,
  "ogImage": "/og.png",
  "pages": {
   "ja": {
