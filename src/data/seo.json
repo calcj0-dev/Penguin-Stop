@@ -1,0 +1,43 @@
+{
+ "note": "検索とシェアのための文言（D10）。避ける言葉は使わない（banned_words.json でテスト）。本番は / が日本語、/en/ が英語",
+ "baseUrl": "https://penguin-stop.vercel.app",
+ "baseUrlProvisional": true,
+ "ogImage": "/og.png",
+ "pages": {
+  "ja": {
+   "path": "/", "htmlLang": "ja", "ogLocale": "ja_JP",
+   "title": "ぴたっとペンギン｜止まれないペンギンを魚の上で止める対戦ボードゲーム（無料・CPU対戦）",
+   "description": "氷の上のペンギンは、岩や仲間にぶつかるまで止まれない。交互にすべらせて、先に魚の上でぴたっと止めたほうが勝ち。CPU対戦（3段階）も1台で2人対戦もOK。盤は毎回変わる。無料・登録不要。",
+   "targetWords": ["ペンギン ゲーム", "2人用 ボードゲーム 無料", "氷 すべる パズル", "ぴたっとペンギン"],
+   "intro": {"h": "どんなゲーム？", "p": ["氷の盤の上で、ペンギンを1匹ずつ交互にすべらせる2人用のゲームです。", "ペンギンは、岩・ほかのペンギン・盤の端にぶつかるまで止まれません。魚を通りすぎても勝ちにはなりません。", "どこで止まるかを読み合って、先に魚の上でぴたっと止めたほうが勝ち。盤は毎回変わります。"]},
+   "rulesH": "遊び方",
+   "winH": "勝利条件（どちらかで勝ち）",
+   "win": ["自分のペンギンを、先に魚のマスで止める（通りすぎるだけではだめ）", "相手が動けなくなる（相手の番に、すべれるペンギンが1匹もない）"],
+   "rules": ["7×7の氷の盤に、岩8個と魚3匹。ペンギンは1人3匹で、自分の側の一番奥の段から始めます。", "自分の番に、ペンギンを1匹選んで、たてか横にすべらせます。岩・ほかのペンギン・盤の端にぶつかるまで止まれません。", "さっき動かしたペンギンは、次の自分の番は休みです（「休」の印）。次の次の番からまた動かせます。", "同じ形（ペンギンの位置・手番・休みのペンギン）が3回出たら引き分けです。"],
+   "faqH": "よくある質問",
+   "faq": [
+    {"q": "無料で遊べますか？", "a": "はい、無料です。登録もダウンロードもいりません。"},
+    {"q": "盤は毎回変わりますか？", "a": "はい。岩と魚の置き方は対局のたびに変わります。どちらかがすぐ必ず勝ててしまう盤は、自動で作り直しています。"},
+    {"q": "何人で遊べますか？", "a": "2人用です。1人なら CPU（やさしい・ふつう・つよい）と、2人なら1台のスマホやタブレットを机に置いて向かい合って遊べます。"}
+   ]
+  },
+  "en": {
+   "path": "/en/", "htmlLang": "en", "ogLocale": "en_US",
+   "title": "Penguin Stop! – Slide Penguins and Stop on a Fish (Free Board Game vs Computer)",
+   "description": "Penguins on ice can't stop until they hit a rock, a friend or the edge. Take turns sliding them – first to stop one right on a fish wins. Play the computer or a friend. Free.",
+   "targetWords": ["penguin game", "two player board game", "sliding puzzle game", "Penguin Stop!"],
+   "intro": {"h": "What is it?", "p": ["A two-player game where you take turns sending penguins across an icy board.", "Penguins keep sliding until they hit a rock, another penguin or the edge. Sliding past a fish doesn't count.", "Read where everyone will stop – first to stop right on a fish wins. Every game has a new board."]},
+   "rulesH": "How to play",
+   "winH": "How to win (either one)",
+   "win": ["Stop one of your penguins right on a fish first (sliding past doesn't count)", "Leave your opponent with no move (none of their penguins can slide on their turn)"],
+   "rules": ["A 7×7 ice board with 8 rocks and 3 fish. Each player has 3 penguins, starting on their own back row.", "On your turn, pick a penguin and slide it up, down, left or right. It keeps going until it hits a rock, another penguin or the edge.", "The penguin you just moved rests on your next turn (marked \u201cRest\u201d). It can move again the turn after.", "The same position (penguins, turn and resting penguins) three times is a draw."],
+   "faqH": "FAQ",
+   "faq": [
+    {"q": "Is it free?", "a": "Yes. No sign-up, no download."},
+    {"q": "Does the board change?", "a": "Yes. Rocks and fish are placed differently every game. Boards where one side could force a quick win are rebuilt automatically."},
+    {"q": "How many players?", "a": "Two. Play the computer (easy, normal, strong) or put one phone or tablet on the table and face a friend."}
+   ]
+  }
+ },
+ "structuredData": {"@type": "VideoGame", "genre": ["Board game", "Strategy", "Puzzle"], "gamePlatform": ["Web browser"], "playMode": ["SinglePlayer", "MultiPlayer"], "numberOfPlayers": {"minValue": 1, "maxValue": 2}, "offers": {"price": 0, "priceCurrency": "JPY"}, "author": {"name": "Ted App Lab", "url": "https://app-lab-rust.vercel.app"}}
+}

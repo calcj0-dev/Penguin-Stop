@@ -1,0 +1,20 @@
+{
+  "note": "版は package.json だけに書く。maxPly とハッシュタグは仮（K）。シェアの URL は seo.json の baseUrl から作る",
+  "board": 7,
+  "rocks": 8,
+  "fish": 3,
+  "forcedDepth": 9,
+  "maxPly": 200,
+  "sides": [
+    { "color": "#d6453d", "name": { "ja": "赤", "en": "Red" }, "order": { "ja": "先手", "en": "First" } },
+    { "color": "#2b6cb0", "name": { "ja": "青", "en": "Blue" }, "order": { "ja": "後手", "en": "Second" } }
+  ],
+  "cpu": {
+    "easy": { "depth": 1, "randomRate": 0.3333 },
+    "normal": { "depth": 3 },
+    "strong": { "maxDepth": 7, "timeLimitMs": 1500 }
+  },
+  "cpuDelayMs": 450,
+  "share": { "hashtag": { "ja": "#ぴたっとペンギン", "en": "" } },
+  "portal": "https://app-lab-rust.vercel.app/?utm_source=penguin-stop&utm_medium=referral&utm_campaign={title|result}"
+}
